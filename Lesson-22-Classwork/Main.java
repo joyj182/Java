@@ -26,6 +26,6 @@ class Main {
   
 
   double celsiusToFarhenheit(double c){
-        return (c*9/5.0+32);
+        return  (c*9/5.0+32);
   }
 }
